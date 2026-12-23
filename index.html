@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>qhaton — work and style</title>
+  <meta name="description" content="qhaton — fullstack developer. selected work, dimensional lab, contacts.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://qhaton.github.io/">
+  <meta property="og:title" content="qhaton — work and style">
+  <meta property="og:description" content="qhaton — fullstack developer. selected work, dimensional lab, contacts.">
+  <meta name="theme-color" content="#000000">
+  <link rel="canonical" href="https://qhaton.github.io/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='monospace' font-size='20' fill='%23ededed'%3Eq%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&family=Lora:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=35">
+  <noscript>
+    <style>
+      #typed::after { content: 'work and style'; }
+      .reveal { opacity: 1; transform: none; }
+      #loader { display: none; }
+      .lab-stage { display: none; } /* без js эта секция бесполезна */
+    </style>
+  </noscript>
+</head>
+<body id="top">
+
+  <div id="loader" aria-hidden="true">
+    <div class="loader-tag">qhaton_</div>
+  </div>
+  <script src="loader.js?v=2"></script>
+
+  <a class="brand" href="#top">qhaton_</a>
+  <nav class="pill" aria-label="menu">
+    <a href="#work">work</a>
+    <a href="#about">about</a>
+    <a href="#lab">lab</a>
+    <a href="#contact">contact</a>
+  </nav>
+
+  <header class="hero">
+    <canvas id="scene" aria-hidden="true"></canvas>
+    <div class="hero-glass">
+      <h1><span id="typed"></span></h1>
+      <p>i build things for the web &amp; windows.</p>
+    </div>
+    <div class="scroll-hint" aria-hidden="true">scroll ↓</div>
+  </header>
+
+  <main>
+    <section class="panel work" id="work" aria-labelledby="work-title">
+      <div class="work-inner wrap">
+        <h2 class="section-label reveal" id="work-title">// selected work</h2>
+
+        <a class="project reveal" href="https://github.com/qhaton/dun-pill" target="_blank" rel="noopener noreferrer">
+          <div class="p-top">
+            <span class="p-num">[01]</span>
+          </div>
+          <div class="p-main">
+            <h3>DynamicPill</h3>
+            <p>apple-style music island for windows — mini player, audio-reactive visualizer, system notifications.</p>
+          </div>
+          <div class="p-foot">
+            <span class="p-stack">c++ · windhawk</span>
+            <span class="arrow" aria-hidden="true"></span>
+          </div>
+        </a>
+
+        <a class="project reveal" href="https://github.com/qhaton/1c-assistant-site" target="_blank" rel="noopener noreferrer">
+          <div class="p-top">
+            <span class="p-num">[02]</span>
+          </div>
+          <div class="p-main">
+            <h3>1C AI Assistant</h3>
+            <p>static site with an ai chat widget — runs on cloudflare workers ai, no api keys.</p>
+          </div>
+          <div class="p-foot">
+            <span class="p-stack">javascript · cloudflare</span>
+            <span class="arrow" aria-hidden="true"></span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="panel about" id="about" aria-labelledby="about-title">
+      <div class="about-inner wrap">
+        <h2 class="section-label reveal" id="about-title">// about</h2>
+        <p class="about-text reveal">i design and build things — from pixel-perfect web interfaces to native windows overlays. minimal by default, obsessive about the details.</p>
+        <canvas class="about-grid" id="about-grid" aria-hidden="true"></canvas>
+      </div>
+    </section>
+
+    <section class="panel lab" id="lab" aria-labelledby="lab-title">
+      <div class="lab-inner wrap">
+        <h2 class="section-label reveal" id="lab-title">// dimensional lab</h2>
+        <div class="lab-stage reveal">
+          <canvas id="lab-canvas" aria-hidden="true"></canvas>
+          <div class="lab-chips" role="group" aria-label="3d shapes">
+            <button type="button" class="lab-chip is-active" data-shape="torus" aria-pressed="true">torus</button>
+            <button type="button" class="lab-chip" data-shape="knot" aria-pressed="false">knot</button>
+            <button type="button" class="lab-chip" data-shape="house" aria-pressed="false">house</button>
+            <button type="button" class="lab-chip" data-shape="wave" aria-pressed="false">wave</button>
+          </div>
+          <div class="lab-hint" aria-hidden="true">drag to rotate</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact-inner wrap">
+        <h2 class="section-label reveal" id="contact-title">// contacts</h2>
+
+        <a class="contact-row reveal" href="https://github.com/qhaton" target="_blank" rel="noopener noreferrer">
+          <span class="c-num">[gh]</span>
+          <span class="c-name">github</span>
+          <span class="c-val">github.com/qhaton</span>
+          <span class="arrow" aria-hidden="true"></span>
+        </a>
+
+        <a class="contact-row reveal" href="mailto:qhaton0@gmail.com">
+          <span class="c-num">[em]</span>
+          <span class="c-name">email</span>
+          <span class="c-val">qhaton0@gmail.com</span>
+          <span class="arrow" aria-hidden="true"></span>
+        </a>
+      </div>
+
+      <footer class="wrap">
+        <span>qhaton © 2026</span>
+        <span id="clock">ams --:--:--</span>
+      </footer>
+    </section>
+  </main>
+
+  <script type="module" src="app.js?v=15"></script>
+  <script type="module" src="lab.js?v=9"></script>
+  <script type="module" src="pager.js?v=3"></script>
+  <script type="module" src="grid.js?v=12"></script>
+</body>
+</html>

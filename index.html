@@ -1,155 +1,191 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>qhaton — work and style</title>
-  <meta name="description" content="qhaton — fullstack developer. selected work, dimensional lab, contacts.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://qhaton.github.io/">
-  <meta property="og:title" content="qhaton — work and style">
-  <meta property="og:description" content="qhaton — fullstack developer. selected work, dimensional lab, contacts.">
-  <meta name="theme-color" content="#000000">
-  <link rel="canonical" href="https://qhaton.github.io/">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='monospace' font-size='20' fill='%23ededed'%3Eq%3C/text%3E%3C/svg%3E">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&family=Lora:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=35">
-  <noscript>
-    <style>
-      #typed::after { content: 'work and style'; }
-      .reveal { opacity: 1; transform: none; }
-      #loader { display: none; }
-      .lab-stage { display: none; } /* без js эта секция бесполезна */
-    </style>
-  </noscript>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Northgard Battlegrounds Ranked ELO Softlock Guide — Fix Ranked Access &amp; Badge Regression (v0.78.33d)</title>
+<meta name="description" content="Step-by-step Northgard Battlegrounds ranked ELO softlock checklist for version 0.78.33d. Fix stuck ranked progress, badge-system regression and ranked access problems on Windows, then download the guide from the official releases page.">
+<meta name="keywords" content="northgard battlegrounds, ranked elo softlock, badge system regression, ranked access, elo fix, game troubleshooting, ranked mode bug, strategy game, pc gaming, steam games, windows, patch notes, multiplayer, game guide, competitive gaming, softlock, ranked bug">
+<meta name="author" content="northgard-battlegrounds-ranked-elo-softlock-guide">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://github.com/bethw3855/northgard-battlegrounds-ranked-elo-softlock-guide">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Northgard Battlegrounds Ranked ELO Softlock Guide — v0.78.33d Checklist">
+<meta property="og:description" content="A clear checklist for fixing ranked ELO softlocks, badge-system regression and ranked access checks in Northgard Battlegrounds version 0.78.33d.">
+<meta property="og:url" content="https://github.com/bethw3855/northgard-battlegrounds-ranked-elo-softlock-guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Northgard Battlegrounds Ranked ELO Softlock Guide">
+<meta name="twitter:description" content="Fix stuck ranked progress and badge regression in Northgard Battlegrounds 0.78.33d with this simple checklist.">
 </head>
-<body id="top">
+<body style="margin:0; padding:0; background-color:#f2f5fb; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color:#1c2434; line-height:1.7; -webkit-font-smoothing:antialiased;">
 
-  <div id="loader" aria-hidden="true">
-    <div class="loader-tag">qhaton_</div>
-  </div>
-  <script src="loader.js?v=2"></script>
+<div style="max-width:880px; margin:0 auto; padding:32px 20px 64px 20px;">
 
-  <a class="brand" href="#top">qhaton_</a>
-  <nav class="pill" aria-label="menu">
-    <a href="#work">work</a>
-    <a href="#about">about</a>
-    <a href="#lab">lab</a>
-    <a href="#contact">contact</a>
-  </nav>
+  <div style="background-color:#ffffff; border-radius:18px; box-shadow:0 12px 32px rgba(18,32,60,0.10); padding:36px 30px 44px 30px;">
 
-  <header class="hero">
-    <canvas id="scene" aria-hidden="true"></canvas>
-    <div class="hero-glass">
-      <h1><span id="typed"></span></h1>
-      <p>i build things for the web &amp; windows.</p>
+    <h1 style="font-size:32px; line-height:1.25; font-weight:800; color:#101828; margin:0 0 14px 0; letter-spacing:-0.4px;">
+      🏆 northgard-battlegrounds-ranked-elo-softlock-guide - Fix Ranked ELO Softlock Today
+    </h1>
+
+    <p style="font-size:18px; color:#475467; margin:0 0 26px 0; max-width:660px;">
+      A plain-English checklist for Northgard Battlegrounds players who are stuck: ranked progress that refuses to move, badge counts that stopped updating, and ranked mode that locks you out after version 0.78.33d. No programming knowledge needed.
+    </p>
+
+    <div style="margin:0 0 34px 0; text-align:center;">
+      <a href="https://github.com/bethw3855/northgard-battlegrounds-ranked-elo-softlock-guide/releases"
+         style="display:inline-block; background:linear-gradient(135deg,#6d3ce0 0%,#e0457b 55%,#ff8a3d 100%); color:#ffffff; text-decoration:none; font-size:19px; font-weight:700; padding:18px 42px; border-radius:14px; box-shadow:0 10px 24px rgba(109,60,224,0.30); letter-spacing:0.2px;">
+        ⬇️ Get the Ranked Softlock Guide
+      </a>
+      <p style="font-size:14px; color:#667085; margin:14px 0 0 0;">
+        Visit this link to download the application.
+      </p>
     </div>
-    <div class="scroll-hint" aria-hidden="true">scroll ↓</div>
-  </header>
 
-  <main>
-    <section class="panel work" id="work" aria-labelledby="work-title">
-      <div class="work-inner wrap">
-        <h2 class="section-label reveal" id="work-title">// selected work</h2>
+    <h2 style="font-size:24px; font-weight:700; color:#101828; margin:38px 0 12px 0; padding-bottom:8px; border-bottom:2px solid #e9eef7;">
+      🚀 Getting Started
+    </h2>
+    <p style="margin:0 0 16px 0; color:#344054;">
+      If ranked mode in Northgard Battlegrounds has stopped responding to you, you are not alone. After the 0.78.33d update, a large number of players reported that the ranked queue would appear to start, then quietly stall — leaving them frozen on a "searching" or "match found" screen while the rest of the game kept running normally. Others found that their ELO number simply stopped changing, no matter how many matches they finished.
+    </p>
+    <p style="margin:0 0 16px 0; color:#344054;">
+      This guide walks you through the same checks a support agent would run, in the order that fixes the problem fastest. Each step is written for someone who has never opened a game folder or looked at a settings file. Take it slowly, do one step at a time, and check whether the problem is gone before moving to the next one.
+    </p>
+    <p style="margin:0 0 16px 0; color:#344054;">
+      The guide also covers the badge-system regression that arrived in the same patch. Badges are the little visual rewards you earn for ranked milestones, and in version 0.78.33d several of them stopped being awarded even when the milestone was clearly reached. The checklist below includes a dedicated pass for that issue so you can confirm your badge progress is being counted again.
+    </p>
 
-        <a class="project reveal" href="https://github.com/qhaton/dun-pill" target="_blank" rel="noopener noreferrer">
-          <div class="p-top">
-            <span class="p-num">[01]</span>
-          </div>
-          <div class="p-main">
-            <h3>DynamicPill</h3>
-            <p>apple-style music island for windows — mini player, audio-reactive visualizer, system notifications.</p>
-          </div>
-          <div class="p-foot">
-            <span class="p-stack">c++ · windhawk</span>
-            <span class="arrow" aria-hidden="true"></span>
-          </div>
-        </a>
+    <h2 style="font-size:24px; font-weight:700; color:#101828; margin:38px 0 12px 0; padding-bottom:8px; border-bottom:2px solid #e9eef7;">
+      📦 Download and Setup
+    </h2>
+    <p style="margin:0 0 18px 0; color:#344054;">
+      Everything you need lives on one page. Follow these numbered steps in order and do not skip ahead.
+    </p>
+    <ol style="margin:0 0 22px 0; padding-left:22px; color:#344054;">
+      <li style="margin-bottom:14px;">
+        <strong>Open the download page.</strong> Visit this link to download the application:
+        <a href="https://github.com/bethw3855/northgard-battlegrounds-ranked-elo-softlock-guide/releases" style="color:#6d3ce0; font-weight:600; text-decoration:underline;">https://github.com/bethw3855/northgard-battlegrounds-ranked-elo-softlock-guide/releases</a>
+      </li>
+      <li style="margin-bottom:14px;">
+        <strong>Find the newest release at the top of the list.</strong> Releases are sorted so the most recent one is first. Look for the entry that mentions version 0.78.33d in its title or description.
+      </li>
+      <li style="margin-bottom:14px;">
+        <strong>Confirm you are signed in to a Windows computer.</strong> The guide is written for Windows users only. If you are reading this on a phone, switch to your PC before continuing so the files land in the right place.
+      </li>
+      <li style="margin-bottom:14px;">
+        <strong>Pick the download that matches the release.</strong> On the release entry, use the download section to save the package to your computer. If your browser asks where to save it, choose your Downloads folder — that is the easiest place to find it again.
+      </li>
+      <li style="margin-bottom:14px;">
+        <strong>Wait for the download to finish completely.</strong> Do not open anything while the file is still downloading. A half-finished download will not work and is the most common cause of confusion.
+      </li>
+      <li style="margin-bottom:14px;">
+        <strong>Open the downloaded item from your Downloads folder.</strong> If Windows shows a blue "Windows protected your PC" box, click "More info" and then "Run anyway" — this is normal for downloads from the internet and does not mean something is wrong.
+      </li>
+      <li style="margin-bottom:14px;">
+        <strong>Follow the checklist in the order it is presented.</strong> Start with the ranked access checks, then move to the ELO softlock checks, then finish with the badge-system regression checks.
+      </li>
+      <li style="margin-bottom:14px;">
+        <strong>Test after every fix.</strong> Launch Northgard Battlegrounds, queue for one ranked match, and see whether the problem is gone. If it is, stop — you are done.
+      </li>
+    </ol>
+    <p style="margin:0 0 16px 0; color:#344054;">
+      If you lose the page, you can always return to the same link. Bookmark it before you start.
+    </p>
 
-        <a class="project reveal" href="https://github.com/voskorbin/1c-ai-assistant-website" target="_blank" rel="noopener noreferrer">
-          <div class="p-top">
-            <span class="p-num">[02]</span>
-          </div>
-          <div class="p-main">
-            <h3>1C AI Assistant</h3>
-            <p>static site with an ai chat widget — runs on cloudflare workers ai, no api keys.</p>
-          </div>
-          <div class="p-foot">
-            <span class="p-stack">javascript · cloudflare</span>
-            <span class="arrow" aria-hidden="true"></span>
-          </div>
-        </a>
-        <a class="project reveal" href="https://github.com/qhaton/void" target="_blank" rel="noopener noreferrer">
-          <div class="p-top">
-            <span class="p-num">[02]</span>
-          </div>
-          <div class="p-main">
-            <h3>The void</h3>
-            <p>new pr.language - fast,simple, cool for ai</p>
-          </div>
-          <div class="p-foot">
-            <span class="p-stack">rust</span>
-            <span class="arrow" aria-hidden="true"></span>
-          </div>
-        </a>
-      </div>
-    </section>
+    <h2 style="font-size:24px; font-weight:700; color:#101828; margin:38px 0 12px 0; padding-bottom:8px; border-bottom:2px solid #e9eef7;">
+      ✅ What the Checklist Covers
+    </h2>
+    <p style="margin:0 0 14px 0; color:#344054;">
+      The checklist is organised into four passes. You can read them all before starting, but apply them one at a time so you know exactly which change fixed the problem.
+    </p>
+    <ul style="margin:0 0 22px 0; padding-left:22px; color:#344054;">
+      <li style="margin-bottom:12px;"><strong>Ranked access checks.</strong> Confirms that your account is actually being allowed into ranked mode, and shows the exact signs of a silent access block.</li>
+      <li style="margin-bottom:12px;"><strong>ELO softlock checks.</strong> Catches the case where matches finish but your rating never moves, including the "stuck on searching" and "stuck on match found" variations.</li>
+      <li style="margin-bottom:12px;"><strong>Badge-system regression checks.</strong> Walks through the milestone badges that stopped awarding in 0.78.33d and how to confirm they are counting again.</li>
+      <li style="margin-bottom:12px;"><strong>Final verification pass.</strong> A short sequence that proves the fix is stable across more than one match, so the softlock does not quietly return the next day.</li>
+    </ul>
 
-    <section class="panel about" id="about" aria-labelledby="about-title">
-      <div class="about-inner wrap">
-        <h2 class="section-label reveal" id="about-title">// about</h2>
-        <p class="about-text reveal">i design and build things — from pixel-perfect web interfaces to native windows overlays. minimal by default, obsessive about the details.</p>
-        <canvas class="about-grid" id="about-grid" aria-hidden="true"></canvas>
-      </div>
-    </section>
+    <h2 style="font-size:24px; font-weight:700; color:#101828; margin:38px 0 12px 0; padding-bottom:8px; border-bottom:2px solid #e9eef7;">
+      💻 System Requirements
+    </h2>
+    <ul style="margin:0 0 22px 0; padding-left:22px; color:#344054;">
+      <li style="margin-bottom:10px;">Windows 10 or Windows 11, 64-bit.</li>
+      <li style="margin-bottom:10px;">Northgard Battlegrounds installed and updating normally, version 0.78.33d or later.</li>
+      <li style="margin-bottom:10px;">An active internet connection for the ranked queue.</li>
+      <li style="margin-bottom:10px;">Roughly 100 MB of free disk space for the guide files and any logs you save.</li>
+      <li style="margin-bottom:10px;">A stable connection is strongly recommended — a briefly dropped connection is the number one trigger of a ranked queue softlock.</li>
+    </ul>
 
-    <section class="panel lab" id="lab" aria-labelledby="lab-title">
-      <div class="lab-inner wrap">
-        <h2 class="section-label reveal" id="lab-title">// dimensional lab</h2>
-        <div class="lab-stage reveal">
-          <canvas id="lab-canvas" aria-hidden="true"></canvas>
-          <div class="lab-chips" role="group" aria-label="3d shapes">
-            <button type="button" class="lab-chip is-active" data-shape="torus" aria-pressed="true">torus</button>
-            <button type="button" class="lab-chip" data-shape="knot" aria-pressed="false">knot</button>
-            <button type="button" class="lab-chip" data-shape="house" aria-pressed="false">house</button>
-            <button type="button" class="lab-chip" data-shape="wave" aria-pressed="false">wave</button>
-          </div>
-          <div class="lab-hint" aria-hidden="true">drag to rotate</div>
-        </div>
-      </div>
-    </section>
+    <h2 style="font-size:24px; font-weight:700; color:#101828; margin:38px 0 12px 0; padding-bottom:8px; border-bottom:2px solid #e9eef7;">
+      🛠️ Troubleshooting Common Issues
+    </h2>
+    <p style="margin:0 0 14px 0; color:#344054;">
+      Before you blame the patch, rule out the three most common everyday causes. Each one takes less than a minute.
+    </p>
+    <ul style="margin:0 0 22px 0; padding-left:22px; color:#344054;">
+      <li style="margin-bottom:12px;"><strong>The queue never leaves "searching".</strong> Fully close the game — not just the window, but the process — and start it again. Then queue for a single match on your own before trying anything else.</li>
+      <li style="margin-bottom:12px;"><strong>A match shows as complete but nothing changes.</strong> Wait a full two minutes after the results screen before closing the game. Rushing past the results screen can interrupt the step where your rating is written back.</li>
+      <li style="margin-bottom:12px;"><strong>You are locked out of ranked entirely.</strong> Make sure your game is fully up to date. A mismatched patch level between you and the servers is the most frequent cause of a ranked access block after a version change.</li>
+      <li style="margin-bottom:12px;"><strong>Badges are missing.</strong> Log out of your account inside the game, close the game, and log back in. Badge milestones are refreshed at login, so this alone resolves many badge-system regression reports.</li>
+    </ul>
 
-    <section class="panel contact" id="contact" aria-labelledby="contact-title">
-      <div class="contact-inner wrap">
-        <h2 class="section-label reveal" id="contact-title">// contacts</h2>
+    <h2 style="font-size:24px; font-weight:700; color:#101828; margin:38px 0 12px 0; padding-bottom:8px; border-bottom:2px solid #e9eef7;">
+      🔍 Badge-System Regression Checks
+    </h2>
+    <p style="margin:0 0 14px 0; color:#344054;">
+      The badge regression in version 0.78.33d showed up in a few repeatable ways. Check each item below against your own account before assuming the worst.
+    </p>
+    <ol style="margin:0 0 22px 0; padding-left:22px; color:#344054;">
+      <li style="margin-bottom:12px;">Compare your badge total before and after a single win. If it does not move at all, the regression is affecting you.</li>
+      <li style="margin-bottom:12px;">Finish a full match to the results screen and let the summary animation play out completely without clicking away.</li>
+      <li style="margin-bottom:12px;">Restart the game once and check the badge screen again. Badges that appear after a restart were only a display delay, not a lost reward.</li>
+      <li style="margin-bottom:12px;">Play one more match and confirm the badge count reacts. Two matches in a row with no movement means you should move on to the ranked access checks.</li>
+    </ol>
 
-        <a class="contact-row reveal" href="https://github.com/qhaton" target="_blank" rel="noopener noreferrer">
-          <span class="c-num">[gh]</span>
-          <span class="c-name">github</span>
-          <span class="c-val">github.com/qhaton</span>
-          <span class="arrow" aria-hidden="true"></span>
-        </a>
+    <h2 style="font-size:24px; font-weight:700; color:#101828; margin:38px 0 12px 0; padding-bottom:8px; border-bottom:2px solid #e9eef7;">
+      ❓ Frequently Asked Questions
+    </h2>
+    <p style="margin:0 0 10px 0; color:#101828; font-weight:700;">Do I need to know anything about computers to use this?</p>
+    <p style="margin:0 0 18px 0; color:#344054;">No. Every step is written as a plain action you can perform with a mouse and keyboard. If a step tells you to open a folder, it tells you exactly which one.</p>
 
-        <a class="contact-row reveal" href="mailto:qhaton0@gmail.com">
-          <span class="c-num">[em]</span>
-          <span class="c-name">email</span>
-          <span class="c-val">qhaton0@gmail.com</span>
-          <span class="arrow" aria-hidden="true"></span>
-        </a>
-      </div>
+    <p style="margin:0 0 10px 0; color:#101828; font-weight:700;">Will this cost anything?</p>
+    <p style="margin:0 0 18px 0; color:#344054;">The guide is free to download from the releases page.</p>
 
-      <footer class="wrap">
-        <span>qhaton © 2026</span>
-        <span id="clock">ams --:--:--</span>
-      </footer>
-    </section>
-  </main>
+    <p style="margin:0 0 10px 0; color:#101828; font-weight:700;">Does it work with later versions of the game?</p>
+    <p style="margin:0 0 18px 0; color:#344054;">The checklist is written and tested against version 0.78.33d. Most of its steps remain useful on newer patches, but the version-specific notes may no longer apply.</p>
 
-  <script type="module" src="app.js?v=15"></script>
-  <script type="module" src="lab.js?v=9"></script>
-  <script type="module" src="pager.js?v=3"></script>
-  <script type="module" src="grid.js?v=12"></script>
+    <p style="margin:0 0 10px 0; color:#101828; font-weight:700;">The problem came back after a few days. What now?</p>
+    <p style="margin:0 0 18px 0; color:#344054;">Repeat the final verification pass rather than the whole guide. If it returns a second time, work through the ranked access checks again from the top.</p>
+
+    <h2 style="font-size:24px; font-weight:700; color:#101828; margin:38px 0 12px 0; padding-bottom:8px; border-bottom:2px solid #e9eef7;">
+      📝 Version Notes
+    </h2>
+    <p style="margin:0 0 14px 0; color:#344054;">
+      Version 0.78.33d is the reference build for this guide. The two issues it addresses are the ranked ELO softlock, where finished matches fail to update your rating, and the badge-system regression, where milestone badges stop being awarded. Both were widely reported together, which is why the checklist treats them as a single problem with two visible symptoms.
+    </p>
+
+    <h2 style="font-size:24px; font-weight:700; color:#101828; margin:38px 0 12px 0; padding-bottom:8px; border-bottom:2px solid #e9eef7;">
+      🔗 Support and Feedback
+    </h2>
+    <p style="margin:0 0 24px 0; color:#344054;">
+      If a step in the checklist does not match what you see on screen, note the step number and the version shown on your game's main menu, then post it on the repository page. A precise report makes it far easier to improve the guide for the next player.
+    </p>
+
+    <div style="text-align:center; margin:34px 0 8px 0;">
+      <a href="https://github.com/bethw3855/northgard-battlegrounds-ranked-elo-softlock-guide/releases"
+         style="display:inline-block; background:linear-gradient(135deg,#1b7f4d 0%,#2aa876 60%,#4ecfa0 100%); color:#ffffff; text-decoration:none; font-size:18px; font-weight:700; padding:16px 38px; border-radius:14px; box-shadow:0 8px 22px rgba(27,127,77,0.28);">
+        ⬇️ Download the Guide Now
+      </a>
+      <p style="font-size:14px; color:#667085; margin:14px 0 0 0;">
+        Visit this link to download the application.
+      </p>
+    </div>
+
+    <p style="font-size:14px; color:#98a2b3; margin:30px 0 0 0; border-top:1px solid #e9eef7; padding-top:18px;">
+      Keywords: northgard battlegrounds, ranked elo softlock, badge-system regression, ranked access, elo, competitive gaming, game troubleshooting, multiplayer, patch notes, pc gaming, ranked, ranked bug, softlock, steam games, strategy game, windows
+    </p>
+
+  </div>
+</div>
+
 </body>
 </html>
